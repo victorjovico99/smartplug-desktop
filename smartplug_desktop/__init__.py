@@ -1,0 +1,2 @@
+"""Smartplug Desktop application package."""
+
